@@ -1,0 +1,189 @@
+{
+  "questions": [
+    {
+      "id": "cut",
+      "type": "choice",
+      "title": "Резать паузы и дубли?",
+      "body": "Ты записывала многие фразы по 2–3 раза — оставил последний полный дубль каждой (вступление, «я как и многие выросла…», «я как человек, который пишет ручкой…», «некоторые требуют каких-то…», «но нет ничего такого…»). Плотно — паузы и дубли вырезаны, будет ~1:40; мягче — ~1:44; только края — дубли остаются, ~2:59.",
+      "options": [
+        {
+          "id": "all",
+          "label": "Плотно, как в эталоне"
+        },
+        {
+          "id": "soft",
+          "label": "Мягче: короткие паузы остаются"
+        },
+        {
+          "id": "edges",
+          "label": "Только тишина в начале и в конце"
+        }
+      ],
+      "default": "all"
+    },
+    {
+      "id": "hook",
+      "type": "choice",
+      "title": "Хук на первые секунды",
+      "options": [
+        {
+          "id": "h1",
+          "label": "как перестать бояться ошибок"
+        },
+        {
+          "id": "h2",
+          "label": "как я избавилась от гиперконтроля"
+        },
+        {
+          "id": "h3",
+          "label": "простейший способ снизить тревожность"
+        },
+        {
+          "id": "own",
+          "label": "Свой текст"
+        },
+        {
+          "id": "none",
+          "label": "Без хука"
+        }
+      ],
+      "default": "h1"
+    },
+    {
+      "id": "teaser",
+      "type": "choice",
+      "title": "Начать с самой сильной фразы?",
+      "body": "«Я купила себе ручку со стёркой» звучит только на 1:10 ролика. Предлагаю показать её в самом начале (2 с), потом ролик идёт с начала.",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Да: «я купила себе ручку со стёркой»"
+        },
+        {
+          "id": "no",
+          "label": "Нет, как есть"
+        }
+      ],
+      "default": "yes"
+    },
+    {
+      "id": "dim",
+      "type": "choice",
+      "title": "Затемнить фон?",
+      "layout": "frames",
+      "options": [
+        {
+          "id": "none",
+          "label": "Как есть",
+          "image": "q-dim-none.jpg"
+        },
+        {
+          "id": "30",
+          "label": "Темнее на 30 %",
+          "image": "q-dim-30.jpg"
+        },
+        {
+          "id": "50",
+          "label": "Темнее на 50 %",
+          "image": "q-dim-50.jpg"
+        }
+      ],
+      "default": "30"
+    },
+    {
+      "id": "music",
+      "type": "choice",
+      "title": "Музыка под голос",
+      "options": [
+        {
+          "id": "atlxs-passo.mp3",
+          "label": "Atlxs — Passo"
+        },
+        {
+          "id": "banana-cake.m4a",
+          "label": "Banana Cake"
+        },
+        {
+          "id": "did-i-drive-you-away.m4a",
+          "label": "Did I Drive You Away"
+        },
+        {
+          "id": "diedlonely-in-the-bleak.m4a",
+          "label": "Diedlonely — In the Bleak"
+        },
+        {
+          "id": "etern-brodyaga.mp3",
+          "label": "Etern — Бродяга"
+        },
+        {
+          "id": "mysterious-and-sad.m4a",
+          "label": "Mysterious and Sad"
+        },
+        {
+          "id": "playboi-carti-made-it.m4a",
+          "label": "Playboi Carti — Made It"
+        },
+        {
+          "id": "sayfalse-esse.mp3",
+          "label": "Sayfalse — Esse"
+        },
+        {
+          "id": "sleepwalker-slowed.m4a",
+          "label": "Sleepwalker (slowed)"
+        },
+        {
+          "id": "tory-lanez-broke.m4a",
+          "label": "Tory Lanez — Broke"
+        },
+        {
+          "id": "none",
+          "label": "Без музыки"
+        }
+      ],
+      "default": "none"
+    },
+    {
+      "id": "stars",
+      "type": "multi",
+      "title": "Звёздочки в «денежных» словах",
+      "body": "Чтобы алгоритм не резал охват: «за 35 рублей» на 1:37.",
+      "options": [
+        {
+          "id": "рублей",
+          "label": "р*блей"
+        }
+      ],
+      "default": [
+        "рублей"
+      ]
+    },
+    {
+      "id": "end",
+      "type": "choice",
+      "title": "Финальная карточка с призывом",
+      "options": [
+        {
+          "id": "e1",
+          "label": "Сохрани, чтобы не забыть 👇"
+        },
+        {
+          "id": "e2",
+          "label": "Подпишись — расскажу ещё про тревожность"
+        },
+        {
+          "id": "e3",
+          "label": "А ты боишься ошибаться? Пиши в комментариях 👇"
+        },
+        {
+          "id": "own",
+          "label": "Свой текст"
+        },
+        {
+          "id": "none",
+          "label": "Без карточки"
+        }
+      ],
+      "default": "e1"
+    }
+  ]
+}

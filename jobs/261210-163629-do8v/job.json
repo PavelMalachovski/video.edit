@@ -1,0 +1,17 @@
+{
+  "id": "261210-163629-do8v",
+  "name": "IMG_0785.mov",
+  "size": 615488740,
+  "type": "video/quicktime",
+  "duration": 200.4,
+  "createdAt": "2026-12-10T16:38:29.301Z",
+  "brief": "Не добавляй черно белые куски",
+  "uploads": [],
+  "runs": [
+    {
+      "step": "analyze",
+      "attempt": 1,
+      "at": "2026-12-10T16:38:29.414Z"
+    }
+  ]
+}

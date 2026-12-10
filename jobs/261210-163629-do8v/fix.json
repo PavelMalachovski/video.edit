@@ -1,0 +1,23 @@
+{
+  "fixes": [
+    {
+      "text": "Правки в редакторе",
+      "at": "2026-12-10T18:03:38.755Z",
+      "version": 2,
+      "timeline": 5,
+      "style": true,
+      "styleFrom": {
+        "variant": "A",
+        "font": "Neutral Face",
+        "hand": "caveat",
+        "colors": {
+          "text": "#FFFFFF",
+          "accent": "#FFD23F",
+          "bar": "#FFFFFF"
+        },
+        "hookY": 1150,
+        "subSize": 42
+      }
+    }
+  ]
+}

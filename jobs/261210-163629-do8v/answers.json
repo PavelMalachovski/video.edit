@@ -10,13 +10,13 @@
     "end": "none"
   },
   "style": {
-    "variant": "A",
-    "font": "Neutral Face",
+    "variant": "B",
+    "font": "Arial Narrow",
     "hand": "caveat",
     "colors": {
       "text": "#FFFFFF",
-      "accent": "#FFD23F",
-      "bar": "#FFFFFF"
+      "accent": "#F2C9C9",
+      "bar": "#F2C9C9"
     },
     "hookY": 1150,
     "subSize": 42

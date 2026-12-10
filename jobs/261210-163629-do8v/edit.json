@@ -1683,7 +1683,7 @@
     }
   ],
   "hook": {
-    "text": "как перестать бояться ошибок",
+    "text": "Гениальный способ избавиться от гиперконтроля",
     "until": 15.96
   },
   "cta": null,
@@ -2052,35 +2052,38 @@
   "music": null,
   "hold": 0.0,
   "transitions": [],
-  "teaser": {
-    "t0": 128.05,
-    "t1": 130.2,
-    "sfx": null
-  },
+  "teaser": null,
   "style": {
-    "font": "forum",
+    "font": "Neutral Face",
     "hand": "caveat",
     "colors": {
       "text": "#FFFFFF",
-      "accent": "#EDE4C1",
-      "bar": "#EDE4C1",
+      "accent": "#FFD23F",
+      "bar": "#FFFFFF",
       "plate": "#111111",
       "outline": "#000000"
     },
     "subtitles": {
       "mode": "soft",
       "words": 3,
-      "size": 64,
+      "size": 42,
       "y": 1440
     },
     "hook": {
       "mode": "accent",
       "size": 108,
-      "y": 240
+      "y": 1150
     },
     "bar": {
       "pos": "bottom",
       "height": 6
     }
-  }
+  },
+  "dim": 0.3,
+  "end": null,
+  "cover": {
+    "t": 16.7,
+    "text": "Гениальный способ избавиться от гиперконтроля"
+  },
+  "ab": null
 }

@@ -2054,12 +2054,12 @@
   "transitions": [],
   "teaser": null,
   "style": {
-    "font": "Neutral Face",
+    "font": "Arial Narrow",
     "hand": "caveat",
     "colors": {
       "text": "#FFFFFF",
-      "accent": "#FFD23F",
-      "bar": "#FFFFFF",
+      "accent": "#F2C9C9",
+      "bar": "#F2C9C9",
       "plate": "#111111",
       "outline": "#000000"
     },
@@ -2075,7 +2075,7 @@
       "y": 1150
     },
     "bar": {
-      "pos": "bottom",
+      "pos": "top",
       "height": 6
     }
   },

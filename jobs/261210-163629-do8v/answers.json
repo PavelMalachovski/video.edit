@@ -1,0 +1,31 @@
+{
+  "answers": {
+    "cut": "all",
+    "hook": "own",
+    "hook.own": "Гениальный способ избавиться от гиперконтроля",
+    "teaser": "no",
+    "dim": "30",
+    "music": "none",
+    "stars": [],
+    "end": "none"
+  },
+  "style": {
+    "variant": "A",
+    "font": "Neutral Face",
+    "hand": "caveat",
+    "colors": {
+      "text": "#FFFFFF",
+      "accent": "#FFD23F",
+      "bar": "#FFFFFF"
+    },
+    "hookY": 1150,
+    "subSize": 42
+  },
+  "speed": 1.1,
+  "cover": {
+    "frame": 0,
+    "text": "Гениальный способ избавиться от гиперконтроля"
+  },
+  "uploads": {},
+  "brief": "Не добавляй черно белые куски"
+}
